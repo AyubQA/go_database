@@ -1,0 +1,8 @@
+# Default ignored files
+/../../go_database /.idea/shelf/
+/../../go_database /.idea/workspace.xml
+# Editor-based HTTP Client requests
+/../../go_database /.idea/httpRequests/
+# Datasource local storage ignored files
+/../../go_database /.idea/dataSources/
+/../../go_database /.idea/dataSources.local.xml
